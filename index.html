@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ansiedade Sob Controle - eBook</title>
+<style>
+/* Reset e estilos gerais */
+* { box-sizing: border-box; margin:0; padding:0;}
+body { font-family: 'Arial', sans-serif; background:#f4f7f8; color:#333; line-height:1.6; }
+header { background:#4A90E2; color:white; padding:60px 20px; text-align:center; animation:fadeInDown 1s ease; }
+header h1 { font-size:2.8em; margin-bottom:10px; }
+header p { font-size:1.2em; }
+.container { max-width:1000px; margin:40px auto; padding:0 20px; }
+
+/* Ebook Section */
+.ebook-section { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:30px; }
+.ebook-section img { max-width:350px; border-radius:10px; box-shadow:0 8px 25px rgba(0,0,0,0.2); animation:float 3s ease-in-out infinite; }
+.ebook-description { flex:1; min-width:280px; animation:fadeIn 1s ease forwards; }
+.ebook-description h2 { color:#4A90E2; margin-bottom:15px; }
+.buy-btn { display:inline-block; background:#FF6A00; color:white; padding:15px 30px; margin:20px 0; font-size:1.3em; border-radius:8px; text-decoration:none; transition:all 0.3s ease; position:fixed; bottom:20px; right:20px; z-index:1000; box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.buy-btn:hover { background:#e05a00; transform:scale(1.05); }
+
+/* Recursos e bônus */
+.features, .bonus, .faq, .testimonials, .urgency { margin-top:60px; animation:fadeInUp 1s ease; }
+.features h2, .bonus h2, .faq h2, .testimonials h2, .urgency h2 { color:#4A90E2; margin-bottom:20px; text-align:center; }
+.features ul, .bonus ul { list-style:none; padding:0; }
+.features li, .bonus li { background:white; margin-bottom:15px; padding:15px; border-radius:8px; box-shadow:0 3px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+.features li:hover, .bonus li:hover { transform:translateY(-5px); }
+
+/* Bônus com destaque */
+.bonus li { border-left:5px solid #FF6A00; }
+
+/* Testemunhos slider */
+.testimonials { overflow:hidden; position:relative; }
+.testimonial { display:flex; align-items:center; gap:15px; min-width:100%; transition:transform 0.5s ease; padding:20px; box-shadow:0 3px 15px rgba(0,0,0,0.1); background:white; border-radius:10px; }
+.testimonial img { width:60px; height:60px; border-radius:50%; object-fit:cover; }
+
+/* FAQ */
+.faq-item { background:white; margin-bottom:10px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+.faq-question { padding:15px; cursor:pointer; font-weight:bold; position:relative; }
+.faq-question::after { content:'+'; position:absolute; right:20px; font-size:1.2em; transition:transform 0.3s;}
+.faq-item.open .faq-question::after { transform:rotate(45deg);}
+.faq-answer { padding:15px; display:none; border-top:1px solid #ddd; }
+
+/* Contador urgência */
+.urgency { background:#FF6A00; color:white; text-align:center; padding:20px; border-radius:8px; font-size:1.2em; font-weight:bold; }
+.urgency span { font-size:1.5em; }
+
+/* Animações */
+@keyframes fadeInDown { from {opacity:0; transform:translateY(-20px);} to {opacity:1; transform:translateY(0);} }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeInUp { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+@keyframes float { 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-10px);} }
+
+/* Mobile */
+@media(max-width:768px) { .ebook-section{flex-direction:column;text-align:center;} .ebook-description{min-width:0;} .buy-btn{position:fixed; bottom:15px; right:15px;}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ansiedade Sob Controle</h1>
+  <p>Como Dominar a Mente Antes Que Ela Te Domine</p>
+</header>
+
+<div class="container">
+
+  <!-- Contador de urgência -->
+  <div class="urgency">
+    Oferta Especial! Apenas <span id="countdown">24:00:00</span> para aproveitar!
+  </div>
+
+  <!-- Seção do eBook -->
+  <div class="ebook-section">
+    <img src="A_3D-rendered_digital_image_features_a_self-help_e.png" alt="Capa do eBook">
+    <div class="ebook-description">
+      <h2>Sobre o eBook</h2>
+      <p>Aprenda a controlar a mente, reduzir a ansiedade e lidar com crises com técnicas práticas de respiração, mindfulness e hábitos diários.</p>
+      <p>Inclui exercícios, checklists e exemplos práticos para aplicar imediatamente.</p>
+      <a class="buy-btn" href="https://pay.hotmart.com/X104342884Y" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Recursos -->
+  <div class="features">
+    <h2>O que você vai aprender</h2>
+    <ul>
+      <li>Identificar gatilhos da ansiedade</li>
+      <li>Técnicas práticas para controlar crises</li>
+      <li>Mindfulness e visualização no dia a dia</li>
+      <li>Reprogramar a mente e fortalecer autoestima</li>
+      <li>Checklists e exercícios fáceis de aplicar</li>
+    </ul>
+  </div>
+
+  <!-- Bônus -->
+  <div class="bonus">
+    <h2>Bônus Exclusivos</h2>
+    <ul>
+      <li>Guia rápido de exercícios anti-ansiedade</li>
+      <li>Checklist para criar rotina mental poderosa</li>
+      <li>Mini curso de 10 minutos sobre respiração e relaxamento</li>
+    </ul>
+  </div>
+
+  <!-- Testemunhos Slider -->
+  <div class="testimonials">
+    <h2>O que nossos leitores dizem</h2>
+    <div class="testimonial-wrapper" style="display:flex; width:300%; transition:transform 0.5s ease;">
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Joana M.">
+        <p>"Este eBook mudou minha vida! Aprendi a controlar minha ansiedade e agora consigo focar no que realmente importa." - <strong>Joana M.</strong></p>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Rafael S.">
+        <p>"Simples, direto e prático. As técnicas funcionam de verdade. Recomendo para todos que sofrem com ansiedade." - <strong>Rafael S.</strong></p>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Maria F.">
+        <p>"Consegui dormir melhor e reduzir crises de ansiedade graças às instruções passo a passo deste eBook." - <strong>Maria F.</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Perguntas Frequentes</h2>
+    <div class="faq-item"><div class="faq-question">O eBook funciona para todos os níveis de ansiedade?</div><div class="faq-answer">Sim! Técnicas práticas e fáceis de aplicar.</div></div>
+    <div class="faq-item"><div class="faq-question">Como recebo o eBook?</div><div class="faq-answer">Entrega digital automática via Hotmart após compra.</div></div>
+    <div class="faq-item"><div class="faq-question">Posso acessar em qualquer dispositivo?</div><div class="faq-answer">Sim! PDF compatível com computador, tablet e celular.</div></div>
+    <div class="faq-item"><div class="faq-question">Existe garantia?</div><div class="faq-answer">Sim, reembolso de acordo com política Hotmart.</div></div>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Ansiedade Sob Controle | Todos os direitos reservados</p>
+</footer>
+
+<script>
+// Contador regressivo 24h
+let countdownTime = 24*60*60; // 24h em segundos
+const countdownEl = document.getElementById('countdown');
+function updateCountdown() {
+  const hours = Math.floor(countdownTime/3600).toString().padStart(2,'0');
+  const minutes = Math.floor((countdownTime%3600)/60).toString().padStart(2,'0');
+  const seconds = (countdownTime%60).toString().padStart(2,'0');
+  countdownEl.textContent = `${hours}:${minutes}:${seconds}`;
+  countdownTime--;
+  if(countdownTime<0) countdownTime = 0;
+}
+setInterval(updateCountdown, 1000);
+
+// FAQ Toggle
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q = item.querySelector('.faq-question');
+  q.addEventListener('click',()=>{
+    item.classList.toggle('open');
+    const a = item.querySelector('.faq-answer');
+    a.style.display = (a.style.display==='block')?'none':'block';
+  });
+});
+
+// Slider Testemunhos
+const wrapper = document.querySelector('.testimonial-wrapper');
+let testimonialIndex = 0;
+function showTestimonial(){ 
+  testimonialIndex = (testimonialIndex+1)%3;
+  wrapper.style.transform = `translateX(-${testimonialIndex*100}%)`;
+}
+setInterval(showTestimonial,5000);
+</script>
+
+</body>
+</html>
